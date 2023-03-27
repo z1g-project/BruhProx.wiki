@@ -1,5 +1,5 @@
 # Customizing your frontend
-The static files (frontend) is generated in the [Ultraviolet-Static](https://github.com/titaniumnetwork-dev/Ultraviolet-Static) repository. You can follow the instructions within the repository to modify the frontend here.
+The static files (frontend) is generated in the [BruhProx-Static](https://github.com/z1g-project/BruhProx-Static) repository. You can follow the instructions within the repository to modify the frontend here.
 
 ## Walkthrough
 Follow the instructions for deployment found in other pages of the wiki. The following steps assume you are in a directory containing the content of BruhProx Instance.
@@ -19,7 +19,7 @@ You should only have to do this once. Any future changes to `BruhProx-static/pub
 
 Enter the BruhProx directory:
 
-```cd ..```
+````cd ..````
 
 Install the new module:
 
