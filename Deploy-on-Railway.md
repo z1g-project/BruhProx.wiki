@@ -13,8 +13,7 @@ Open link to template
 ### Beware
 Railway has confirmed this repository violates Railway's Fair Use policy due to it having a proxy in it. See [circumventing deployment restrictions](https://github.com/z1g-project/BruhProx/wiki/Circumventing-deployment-restrictions) to prevent your deployment on Railway from being immediately flagged.
 
-####[Not Allowed](https://railway.app/legal/fair-use)
+[Not Allowed](https://railway.app/legal/fair-use)
 Mirrors/Userbots
-***
 
 **Deploy at your own risk.**
